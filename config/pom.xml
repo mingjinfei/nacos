@@ -134,6 +134,11 @@
             <artifactId>hamcrest</artifactId>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>com.alibaba.nacos</groupId>
+            <artifactId>nacos-aes-encryption-plugin</artifactId>
+            <version>${nacos-aes-encryption-plugin.version}</version>
+        </dependency>
     </dependencies>
     <build>
         <plugins>
